@@ -1,0 +1,7 @@
+{
+  "users": {
+    "alice": ["admin", "operator"],
+    "bob":   ["viewer"],
+    "carol": ["operator"]
+  }
+}
